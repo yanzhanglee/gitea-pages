@@ -1,0 +1,17 @@
+services:
+  egit-pages:
+    build: .
+    image: egit-pages:0.1.0
+    restart: unless-stopped
+    environment:
+      PAGES_CONFIG: /config/config.json
+      PAGES_WEBHOOK_SECRET: change-me
+      PAGES_ADMIN_TOKEN: change-me
+      GITEA_CLONE_USER: egit-pages-bot
+      GITEA_CLONE_PASSWORD: change-me
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./config.json:/config/config.json:ro
+      - ./data:/app/data
+      - ./work:/app/work

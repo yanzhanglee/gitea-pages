@@ -1,0 +1,21 @@
+{
+  "listen": {
+    "host": "0.0.0.0",
+    "port": 8080
+  },
+  "giteaBaseUrl": "https://egit.efunds.com.cn",
+  "externalBaseUrl": "https://pages.egit.efunds.com.cn",
+  "storageDir": "./data/pages",
+  "workDir": "./work",
+  "siteDbPath": "./data/sites.json",
+  "webhookSecret": "replace-me",
+  "adminToken": "replace-me",
+  "giteaCloneUser": "egit-pages-bot",
+  "giteaClonePassword": "replace-with-readonly-token",
+  "limits": {
+    "maxFiles": 5000,
+    "maxBytes": 209715200,
+    "maxFileBytes": 26214400
+  },
+  "sites": []
+}
